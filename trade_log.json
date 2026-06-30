@@ -1,0 +1,140 @@
+[
+  {
+    "t": 21,
+    "action": "BUY",
+    "price": 105.6147042464104,
+    "shares": 94
+  },
+  {
+    "t": 49,
+    "action": "SELL",
+    "price": 98.55769064774425,
+    "shares": 0
+  },
+  {
+    "t": 52,
+    "action": "BUY",
+    "price": 100.13028540776821,
+    "shares": 92
+  },
+  {
+    "t": 56,
+    "action": "SELL",
+    "price": 97.3106104558881,
+    "shares": 0
+  },
+  {
+    "t": 57,
+    "action": "BUY",
+    "price": 98.96033782212389,
+    "shares": 91
+  },
+  {
+    "t": 91,
+    "action": "SELL",
+    "price": 104.72991708347664,
+    "shares": 0
+  },
+  {
+    "t": 96,
+    "action": "BUY",
+    "price": 104.26321233006942,
+    "shares": 91
+  },
+  {
+    "t": 107,
+    "action": "SELL",
+    "price": 109.31278965194807,
+    "shares": 0
+  },
+  {
+    "t": 109,
+    "action": "BUY",
+    "price": 113.23846799821503,
+    "shares": 88
+  },
+  {
+    "t": 113,
+    "action": "SELL",
+    "price": 115.74733874132279,
+    "shares": 0
+  },
+  {
+    "t": 118,
+    "action": "BUY",
+    "price": 117.21970622643849,
+    "shares": 86
+  },
+  {
+    "t": 121,
+    "action": "SELL",
+    "price": 114.24854198113579,
+    "shares": 0
+  },
+  {
+    "t": 123,
+    "action": "BUY",
+    "price": 112.9995123036016,
+    "shares": 87
+  },
+  {
+    "t": 133,
+    "action": "SELL",
+    "price": 103.03494350982284,
+    "shares": 0
+  },
+  {
+    "t": 136,
+    "action": "BUY",
+    "price": 103.53496430256978,
+    "shares": 87
+  },
+  {
+    "t": 147,
+    "action": "SELL",
+    "price": 109.57954744360852,
+    "shares": 0
+  },
+  {
+    "t": 152,
+    "action": "BUY",
+    "price": 106.79134735152667,
+    "shares": 89
+  },
+  {
+    "t": 196,
+    "action": "SELL",
+    "price": 93.22417677856674,
+    "shares": 0
+  },
+  {
+    "t": 199,
+    "action": "BUY",
+    "price": 91.5350173131524,
+    "shares": 90
+  },
+  {
+    "t": 217,
+    "action": "SELL",
+    "price": 98.40911680318888,
+    "shares": 0
+  },
+  {
+    "t": 230,
+    "action": "BUY",
+    "price": 88.85340957241506,
+    "shares": 100
+  },
+  {
+    "t": 245,
+    "action": "SELL",
+    "price": 97.07396955516772,
+    "shares": 0
+  },
+  {
+    "t": 246,
+    "action": "BUY",
+    "price": 99.75646279468309,
+    "shares": 97
+  }
+]

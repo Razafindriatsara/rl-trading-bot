@@ -1,0 +1,31 @@
+{
+  "project": "10_rl-trading-bot",
+  "agent": "DQN (MLPRegressor Q-function, Experience Replay)",
+  "training": {
+    "n_episodes": 60,
+    "episode_len": 120,
+    "train_days": 504,
+    "final_epsilon": 0.1608,
+    "avg_return_last10ep": 8.259
+  },
+  "backtest": {
+    "test_days": 252,
+    "portfolio_return_pct": -0.378,
+    "buy_and_hold_pct": -1.156,
+    "sharpe_ratio": 0.0933,
+    "max_drawdown_pct": -20.782,
+    "n_trades": 23
+  },
+  "architecture": {
+    "state_dim": 8,
+    "actions": [
+      "HOLD",
+      "BUY",
+      "SELL"
+    ],
+    "q_network": "8 -> 128 -> 64 -> 3 (MLPRegressor)",
+    "replay_buffer": 5000,
+    "gamma": 0.99,
+    "eps_decay": 0.97
+  }
+}
